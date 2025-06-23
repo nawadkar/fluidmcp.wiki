@@ -4,3 +4,5 @@ Welcome to the fluidmcp wiki!
 ![fluidmcp_edit-env (1)](https://github.com/user-attachments/assets/a399e667-22a5-4475-8789-dbe0bb14cb62)
 ![fluidmcp_file+(online-video-cutter](https://github.com/user-attachments/assets/a73dbd21-56fc-4bde-9228-29de816d5816)
 ![fluidmcp_secure+(online-video-cutter](https://github.com/user-attachments/assets/404a3f06-dda2-4e19-a365-e08322947fdc)
+![fluidmcp_file_1](https://github.com/user-attachments/assets/124fe846-a343-46c4-a4c7-271573785b21)
+![fluidmcp_file_2_new](https://github.com/user-attachments/assets/096b8ae5-c695-45c4-b4e9-922629c1447c)
