@@ -8,5 +8,6 @@ Welcome to the fluidmcp wiki!
 ![fluidmcp_file_2_new](https://github.com/user-attachments/assets/096b8ae5-c695-45c4-b4e9-922629c1447c)
 
 https://github.com/user-attachments/assets/1bbfd0e1-060e-4106-a1ce-77f46c7ac37d
+
 https://github.com/user-attachments/assets/fb81db4e-e189-4cbe-9b34-befe7190840f
 
