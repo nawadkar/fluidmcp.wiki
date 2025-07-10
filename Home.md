@@ -20,4 +20,8 @@ https://github.com/user-attachments/assets/a36a832d-0ac7-44ab-8831-ecbf7e3032c7
 ![fluidmcp_run_individual (2)](https://github.com/user-attachments/assets/4073c072-3210-4e88-a84a-162e13af168b)
 ![fluidmcp_secure_2](https://github.com/user-attachments/assets/5bc9e34c-99fc-46c3-ba75-025de9077811)
 ![fluidmcp_secure_1](https://github.com/user-attachments/assets/6d5d38c5-c912-476a-af85-f7da44b15358)
+![proposed upsert flow _ Mermaid Chart-2025-07-07-144746](https://github.com/user-attachments/assets/94f9888a-fe15-455a-960e-056282248f94)
+![Current upsert-file architecture _ Mermaid Chart-2025-07-07-144759](https://github.com/user-attachments/assets/52403f62-afe8-4349-9c8b-02bbf4203853)
 
+![Current upsert-file architecture _ Mermaid Chart-2025-07-08-062320](https://github.com/user-attachments/assets/3ed555ca-5891-4d06-b692-a360cce517a3)
+![proposed upsert flow _ Mermaid Chart-2025-07-08-062354](https://github.com/user-attachments/assets/15b25078-beee-48bf-a2fd-27ac4d65fcc8)
